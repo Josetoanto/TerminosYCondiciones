@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Términos de Uso - Jala Inc.</title>
+    <style>
+        :root {
+            --primary-color: #0f172a;
+            --primary-hover: #1e293b;
+            --accent-color: #3b82f6;
+            --text-color: #334155;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: var(--card-bg);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        .nav-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: var(--primary-color);
+        }
+
+        nav select {
+            padding: 8px 12px;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            background-color: var(--card-bg);
+            font-size: 0.95rem;
+            cursor: pointer;
+            outline: none;
+        }
+
+        nav select:focus {
+            border-color: var(--accent-color);
+        }
+
+        main {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .page-section {
+            display: none;
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            animation: fadeIn 0.3s ease-in-out;
+        }
+
+        .page-section.active {
+            display: block;
+        }
+
+        h1, h2, h3, h4 {
+            color: #0f172a;
+            margin-top: 0;
+        }
+
+        h1 {
+            font-size: 2rem;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 10px;
+            text-transform: uppercase;
+        }
+
+        h2 {
+            font-size: 1.4rem;
+            margin-top: 30px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 5px;
+        }
+
+        h3 {
+            font-size: 1.15rem;
+            margin-top: 20px;
+            color: #1e293b;
+        }
+
+        ul, ol {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .meta-date {
+            font-style: italic;
+            color: #64748b;
+            margin-bottom: 20px;
+        }
+
+        .warning-box {
+            background-color: #fef2f2;
+            border-left: 4px solid #ef4444;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 0 8px 8px 0;
+            color: #991b1b;
+        }
+
+        .disclaimer-box {
+            background-color: #f1f5f9;
+            font-family: monospace;
+            font-size: 0.9rem;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            white-space: pre-line;
+            text-align: justify;
+        }
+
+        .btn-nav {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 20px;
+            transition: background-color 0.2s;
+            cursor: pointer;
+            border: none;
+            font-weight: 500;
+        }
+
+        .btn-nav:hover {
+            background-color: var(--primary-hover);
+        }
+
+        .flex-buttons {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 30px;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 600px) {
+            .page-section {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <div class="logo">Jala Inc. Terms of Use</div>
+            <nav>
+                <select id="pageSelect" onchange="navigateToPage(this.value)">
+                    <option value="page1">Página 1: Acuerdo de Términos</option>
+                    <option value="page2">Página 2: Índice de Contenidos</option>
+                    <option value="page3">Página 3: Servicios y Propiedad Intelectual</option>
+                    <option value="page4">Página 4: Licencia de Uso y Envíos</option>
+                    <option value="page5">Página 5: Responsabilidades y Declaraciones</option>
+                    <option value="page6">Página 6: Actividades Prohibidas (1-8)</option>
+                    <option value="page7">Página 7: Actividades Prohibidas (9-21)</option>
+                    <option value="page8">Página 8: Contribuciones y Licencia</option>
+                    <option value="page9">Página 9: Gestión y Cancelación del Servicio</option>
+                    <option value="page10">Página 10: Modificaciones e Interrupciones</option>
+                    <option value="page11">Página 11: Ley Aplicable y Arbitraje</option>
+                    <option value="page12">Página 12: Excepciones y Descargo de Responsabilidad</option>
+                    <option value="page13">Página 13: Limitación de Responsabilidad</option>
+                    <option value="page14">Página 14: Indemnización y Datos de Usuario</option>
+                    <option value="page15">Página 15: Comunicaciones Electrónicas y Varios</option>
+                    <option value="page16">Página 16: Disposiciones Finales y Contacto</option>
+                </select>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="page1" class="page-section active">
+            <h1>TERMS OF USE</h1>
+            <p class="meta-date">Last updated 24/06/2026</p>
+            <h2>AGREEMENT TO OUR LEGAL TERMS</h2>
+            <p>We are Jala Inc ("Company," "we," "us," "our")[cite: 510].</p>
+            <p>We operate, as well as any other related products and services that refer or link to these legal terms (the "Legal Terms") (collectively, the "Services")[cite: 511].</p>
+            <p>You can contact us by email at <strong>joseantoniorodriguezflores34@gmail.com</strong>[cite: 512].</p>
+            <p>These Legal Terms constitute a legally binding agreement made between you, whether personally or on behalf of an entity ("you"), and concerning your access to and use of the Services[cite: 513]. You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms[cite: 514].</p>
+            
+            <div class="warning-box">
+                <strong>IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY[cite: 515].</strong>
+            </div>
+            
+            <p>Supplemental terms and conditions or documents that may be posted on the Services from time to time are hereby expressly incorporated herein by reference[cite: 516]. We reserve the right, in our sole discretion, to make changes or modifications to these Legal Terms at any time and for any reason[cite: 517]. We will alert you about any changes by updating the "Last updated" date of these Legal Terms, and you waive any right to receive specific notice of each such change[cite: 518]. It is your responsibility to periodically review these Legal Terms to stay informed of updates[cite: 519].</p>
+            <p>You will be subject to, and will be deemed to have been made aware of and to have accepted, the changes in any revised Legal Terms by your continued use of the Services after the date such revised Legal Terms are posted[cite: 520].</p>
+            
+            <div class="flex-buttons">
+                <span></span>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page2" class="page-section">
+            <p>We recommend that you print a copy of these Legal Terms for your records[cite: 521].</p>
+            <h2>TABLE OF CONTENTS</h2>
+            <ol style="font-weight: bold; line-height: 2;">
+                <li><a href="#" onclick="navigateToPage('page3'); return false;">OUR SERVICES</a></li>
+                <li><a href="#" onclick="navigateToPage('page3'); return false;">INTELLECTUAL PROPERTY RIGHTS</a></li>
+                <li><a href="#" onclick="navigateToPage('page5'); return false;">USER REPRESENTATIONS</a></li>
+                <li><a href="#" onclick="navigateToPage('page6'); return false;">PROHIBITED ACTIVITIES</a></li>
+                <li><a href="#" onclick="navigateToPage('page8'); return false;">USER GENERATED CONTRIBUTIONS</a></li>
+                <li><a href="#" onclick="navigateToPage('page8'); return false;">CONTRIBUTION LICENSE</a></li>
+                <li><a href="#" onclick="navigateToPage('page9'); return false;">SERVICES MANAGEMENT</a></li>
+                <li><a href="#" onclick="navigateToPage('page9'); return false;">TERM AND TERMINATION</a></li>
+                <li><a href="#" onclick="navigateToPage('page10'); return false;">MODIFICATIONS AND INTERRUPTIONS</a></li>
+                <li><a href="#" onclick="navigateToPage('page11'); return false;">GOVERNING LAW</a></li>
+                <li><a href="#" onclick="navigateToPage('page11'); return false;">DISPUTE RESOLUTION</a></li>
+                <li><a href="#" onclick="navigateToPage('page12'); return false;">CORRECTIONS</a></li>
+                <li><a href="#" onclick="navigateToPage('page12'); return false;">DISCLAIMER</a></li>
+                <li><a href="#" onclick="navigateToPage('page13'); return false;">LIMITATIONS OF LIABILITY</a></li>
+                <li><a href="#" onclick="navigateToPage('page14'); return false;">INDEMNIFICATION</a></li>
+                <li><a href="#" onclick="navigateToPage('page14'); return false;">USER DATA</a></li>
+                <li><a href="#" onclick="navigateToPage('page15'); return false;">ELECTRONIC COMMUNICATIONS, TRANSACTIONS, AND SIGNATURES</a></li>
+                <li><a href="#" onclick="navigateToPage('page15'); return false;">MISCELLANEOUS</a></li>
+                <li><a href="#" onclick="navigateToPage('page16'); return false;">CONTACT US</a></li>
+            </ol>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page3" class="page-section">
+            <h2>1. OUR SERVICES</h2>
+            <p>The information provided when using the Services is not intended for distribution to or use by any person or entity in any jurisdiction or country where such distribution or use would be contrary to law or regulation or which would subject us to any registration requirement within such jurisdiction or country[cite: 543]. Accordingly, those persons who choose to access the Services from other locations do so on their own initiative and are solely responsible for compliance with local laws, if and to the extent local laws are applicable[cite: 544].</p>
+            
+            <h2>2. INTELLECTUAL PROPERTY RIGHTS</h2>
+            <h3>Our intellectual property</h3>
+            <p>We are the owner or the licensee of all intellectual property rights in our Services, including all source code, databases, functionality, software, website designs, audio, video, text, photographs, and graphics in the Services (collectively, the "Content"), as well as the trademarks, service marks, and logos contained therein (the "Marks")[cite: 548].</p>
+            <p>Our Content and Marks are protected by copyright and trademark laws (and various other intellectual property rights and unfair competition laws) and treaties around the world[cite: 549]. The Content and Marks are provided in or through the Services "AS IS" for your personal, non-commercial use or internal business purpose only[cite: 550].</p>
+            
+            <h3>Your use of our Services</h3>
+            <p>Subject to your compliance with these Legal Terms, including the "PROHIBITED ACTIVITIES" section below, we grant you a non-exclusive, non-transferable, revocable license to[cite: 552, 553, 554]:</p>
+            <ul>
+                <li>access the Services; and [cite: 556]</li>
+            </ul>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page4" class="page-section">
+            <ul>
+                <li>download or print a copy of any portion of the Content to which you have properly gained access[cite: 558],</li>
+            </ul>
+            <p>solely for your personal, non-commercial use or internal business purpose[cite: 559].</p>
+            <p>Except as set out in this section or elsewhere in our Legal Terms, no part of the Services and no Content or Marks may be copied, reproduced, aggregated, republished, uploaded, posted, publicly displayed, encoded, translated, transmitted, distributed, sold, licensed, or otherwise exploited for any commercial purpose whatsoever, without our express prior written permission[cite: 560].</p>
+            <p>If you wish to make any use of the Services, Content, or Marks other than as set out in this section or elsewhere in our Legal Terms, please address your request to us[cite: 561]. If we ever grant you the permission to post, reproduce, or publicly display any part of our Services or Content, you must identify us as the owners or licensors of the Services, Content, or Marks and ensure that any copyright or proprietary notice appears or is visible on posting, reproducing, or displaying our Content[cite: 561].</p>
+            <p>We reserve all rights not expressly granted to you in and to the Services, Content, and Marks[cite: 562].</p>
+            <p>Any breach of these Intellectual Property Rights will constitute a material breach of our Legal Terms and your right to use our Services will terminate immediately[cite: 563].</p>
+            
+            <h3>Your submissions</h3>
+            <p>Please review this section and the "PROHIBITED ACTIVITIES" section carefully prior to using our Services to understand the (a) rights you give us and (b) obligations you have when you post or upload any content through the Services[cite: 565].</p>
+            <p><strong>Submissions:</strong> By directly sending us any question, comment, suggestion, idea, feedback, or other information about the Services ("Submissions"), you agree to assign to us all intellectual property rights in such Submission[cite: 566]. You agree that we shall own this Submission and be entitled to its unrestricted use and dissemination for any lawful purpose, commercial or otherwise, without acknowledgment or compensation to you[cite: 567, 568].</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page5" class="page-section">
+            <p><strong>You are responsible for what you post or upload:</strong> By sending us Submissions through any part of the Services you[cite: 569]:</p>
+            <ul>
+                <li>confirm that you have read and agree with our "PROHIBITED ACTIVITIES" and will not post, send, publish, upload, or transmit through the Services any Submission that is illegal, harassing, hateful, harmful, defamatory, obscene, bullying, abusive, discriminatory, threatening to any person or group, sexually explicit, false, inaccurate, deceitful, or misleading; [cite: 573]</li>
+                <li>to the extent permissible by applicable law, waive any and all moral rights to any such Submission; [cite: 574]</li>
+                <li>warrant that any such Submission are original to you or that you have the necessary rights and licenses to submit such Submissions and that you have full authority to grant us the above-mentioned rights in relation to your Submissions; and [cite: 575, 576]</li>
+                <li>warrant and represent that your Submissions do not constitute confidential information[cite: 577].</li>
+            </ul>
+            <p>You are solely responsible for your Submissions and you expressly agree to reimburse us for any and all losses that we may suffer because of your breach of (a) this section, (b) any third party's intellectual property rights, or (c) applicable law[cite: 578].</p>
+            
+            <h2>3. USER REPRESENTATIONS</h2>
+            <p>By using the Services, you represent and warrant that:</p>
+            <ul>
+                <li>(1) you have the legal capacity and you agree to comply with these Legal Terms; [cite: 580]</li>
+                <li>(2) you are not a minor in the jurisdiction in which you reside; [cite: 581]</li>
+                <li>(3) you will not access the Services through automated or non-human means, whether through a bot, script or otherwise; [cite: 582]</li>
+                <li>(4) you will not use the Services for any illegal or unauthorized purpose; and [cite: 583]</li>
+                <li>(5) your use of the Services will not violate any applicable law or regulation[cite: 584].</li>
+            </ul>
+            <p>If you provide any information that is untrue, inaccurate, not current, or incomplete, we have the right to suspend or terminate your account and refuse any and all current or future use of the Services (or any portion thereof)[cite: 585].</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page6" class="page-section">
+            <h2>4. PROHIBITED ACTIVITIES</h2>
+            <p>You may not access or use the Services for any purpose other than that for which we make the Services available[cite: 587]. The Services may not be used in connection with any commercial endeavors except those that are specifically endorsed or approved by us[cite: 588].</p>
+            <p>As a user of the Services, you agree not to:</p>
+            <ul>
+                <li>Systematically retrieve data or other content from the Services to create or compile, directly or indirectly, a collection, compilation, database, or directory without written permission from us[cite: 590].</li>
+                <li>Trick, defraud, or mislead us and other users, especially in any attempt to learn sensitive account information such as user passwords[cite: 591].</li>
+                <li>Circumvent, disable, or otherwise interfere with security-related features of the Services, including features that prevent or restrict the use or copying of any Content or enforce limitations on the use of the Services and/or the Content contained therein[cite: 592, 593].</li>
+                <li>Disparage, tarnish, or otherwise harm, in our opinion, us and/or the Services[cite: 594].</li>
+                <li>Use any information obtained from the Services in order to harass, abuse, or harm another person[cite: 595].</li>
+                <li>Make improper use of our support services or submit false reports of abuse or misconduct[cite: 596].</li>
+                <li>Use the Services in a manner inconsistent with any applicable laws or regulations[cite: 597].</li>
+                <li>Engage in unauthorized framing of or linking to the Services[cite: 598].</li>
+            </ul>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page7" class="page-section">
+            <ul>
+                <li>Upload or transmit (or attempt to upload or to transmit) viruses, Trojan horses, or other material, including excessive use of capital letters and spamming (continuous posting of repetitive text), that interferes with any party's uninterrupted use and enjoyment of the Services or modifies, impairs, disrupts, alters, or interferes with the use, features, functions, operation, or maintenance of the Services[cite: 599, 600].</li>
+                <li>Engage in any automated use of the system, such as using scripts to send comments or messages, or using any data mining, robots, or similar data gathering and extraction tools[cite: 601].</li>
+                <li>Delete the copyright or other proprietary rights notice from any Content[cite: 602].</li>
+                <li>Attempt to impersonate another user or person or use the username of another user[cite: 603].</li>
+                <li>Upload or transmit (or attempt to upload or to transmit) any material that acts as a passive or active information collection or transmission mechanism, including without limitation, clear graphics interchange formats ("gifs"), 1x1 pixels, web bugs, cookies, or other similar devices (sometimes referred to as "spyware" or "passive collection mechanisms" or "pcms")[cite: 604].</li>
+                <li>Interfere with, disrupt, or create an undue burden on the Services or the networks or services connected to the Services[cite: 605].</li>
+                <li>Harass, annoy, intimidate, or threaten any of our employees or agents engaged in providing any portion of the Services to you[cite: 606].</li>
+                <li>Attempt to bypass any measures of the Services designed to prevent or restrict access to the Services, or any portion of the Services[cite: 607].</li>
+                <li>Copy or adapt the Services' software, including but not limited to Flash, PHP, HTML, JavaScript, or other code[cite: 608].</li>
+                <li>Except as permitted by applicable law, decipher, decompile, disassemble, or reverse engineer any of the software comprising or in any way making up a part of the Services[cite: 609].</li>
+                <li>Except as may be the result of standard search engine or Internet browser usage, use, launch, develop, or distribute any automated system, including without limitation, any spider, robot, cheat utility, scraper, or offline reader that accesses the Services, or use or launch any unauthorized script or other software[cite: 610].</li>
+                <li>Use a buying agent or purchasing agent to make purchases on the Services[cite: 611].</li>
+                <li>Make any unauthorized use of the Services, including collecting usernames and/or email addresses of users by electronic or other means for the purpose of sending unsolicited email, or creating user accounts by automated means or under false pretenses[cite: 612].</li>
+            </ul>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page8" class="page-section">
+            <ul>
+                <li>Use the Services as part of any effort to compete with us or otherwise use the Services and/or the Content for any revenue-generating endeavor or commercial enterprise[cite: 613].</li>
+            </ul>
+            
+            <h2>5. USER GENERATED CONTRIBUTIONS</h2>
+            <p>The Services does not offer users to submit or post content[cite: 615]. We may provide you with the opportunity to create, submit, post, display, transmit, perform, publish, distribute, or broadcast content and materials to us or on the Services, including but not limited to text, writings, video, audio, photographs, graphics, comments, suggestions, or personal information or other material (collectively, "Contributions")[cite: 616]. Contributions may be viewable by other users of the Services and through third-party websites[cite: 617].</p>
+            
+            <h2>6. CONTRIBUTION LICENSE</h2>
+            <p>You and Services agree that we may access, store, process, and use any information and personal data that you provide and your choices (including settings)[cite: 620]. By submitting suggestions or other feedback regarding the Services, you agree that we can use and share such feedback for any purpose without compensation to you[cite: 621].</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page9" class="page-section">
+            <p>We do not assert any ownership over your Contributions[cite: 622]. You retain full ownership of all of your Contributions and any intellectual property rights or other proprietary rights associated with your Contributions[cite: 622]. We are not liable for any statements or representations in your Contributions provided by you in any area on the Services[cite: 623]. You are solely responsible for your Contributions to the Services and you expressly agree to exonerate us from any and all responsibility and to refrain from any legal action against us regarding your Contributions[cite: 624].</p>
+            
+            <h2>7. SERVICES MANAGEMENT</h2>
+            <p>We reserve the right, but not the obligation, to:</p>
+            <ul>
+                <li>(1) monitor the Services for violations of these Legal Terms; [cite: 626]</li>
+                <li>(2) take appropriate legal action against anyone who, in our sole discretion, violates the law or these Legal Terms, including without limitation, reporting such user to law enforcement authorities; [cite: 627]</li>
+                <li>(3) in our sole discretion and without limitation, refuse, restrict access to, limit the availability of, or disable (to the extent technologically feasible) any of your Contributions or any portion thereof; [cite: 628]</li>
+                <li>(4) in our sole discretion and without limitation, notice, or liability, to remove from the Services or otherwise disable all files and content that are excessive in size or are in any way burdensome to our systems; and [cite: 629]</li>
+                <li>(5) otherwise manage the Services in a manner designed to protect our rights and property and to facilitate the proper functioning of the Services[cite: 630].</li>
+            </ul>
+            
+            <h2>8. TERM AND TERMINATION</h2>
+            <p>These Legal Terms shall remain in full force and effect while you use the Services[cite: 632].</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page10" class="page-section">
+            <div class="warning-box">
+                WITHOUT LIMITING ANY OTHER PROVISION OF THESE LEGAL TERMS, WE RESERVE THE RIGHT TO, IN OUR SOLE DISCRETION AND WITHOUT NOTICE OR LIABILITY, DENY ACCESS TO AND USE OF THE SERVICES (INCLUDING BLOCKING CERTAIN IP ADDRESSES), TO ANY PERSON FOR ANY REASON OR FOR NO REASON, INCLUDING WITHOUT LIMITATION FOR BREACH OF ANY REPRESENTATION, WARRANTY, OR COVENANT CONTAINED IN THESE LEGAL TERMS OR OF ANY APPLICABLE LAW OR REGULATION[cite: 633, 634].
+            </div>
+            <p>WE MAY TERMINATE YOUR USE OR PARTICIPATION IN THE SERVICES OR DELETE ANY CONTENT OR INFORMATION THAT YOU POSTED AT ANY TIME, WITHOUT WARNING, IN OUR SOLE DISCRETION[cite: 635].</p>
+            <p>If we terminate or suspend your account for any reason, you are prohibited from registering and creating a new account under your name, a fake or borrowed name, or the name of any third party, even if you may be acting on behalf of the third party[cite: 636]. In addition to terminating or suspending your account, we reserve the right to take appropriate legal action, including without limitation pursuing civil, criminal, and injunctive redress[cite: 637].</p>
+            
+            <h2>9. MODIFICATIONS AND INTERRUPTIONS</h2>
+            <p>We reserve the right to change, modify, or remove the contents of the Services at any time or for any reason at our sole discretion without notice[cite: 639]. However, we have no obligation to update any information on our Services[cite: 640]. We will not be liable to you or any third party for any modification, price change, suspension, or discontinuance of the Services[cite: 641].</p>
+            <p>We cannot guarantee the Services will be available at all times[cite: 642]. We may experience hardware, software, or other problems or need to perform maintenance related to the Services, resulting in interruptions, delays, or errors[cite: 643]. We reserve the right to change, revise, update, suspend, discontinue, or otherwise modify the Services at any time or for any reason without notice to you[cite: 644]. You agree that we have no liability whatsoever for any loss, damage, or inconvenience caused by your inability to access or use the Services during any downtime or discontinuance of the Services[cite: 645]. Nothing in these Legal Terms will be construed to obligate us to maintain and support the Services or to supply any corrections, updates, or releases in connection therewith[cite: 646].</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page11" class="page-section">
+            <h2>10. GOVERNING LAW</h2>
+            <p>These Legal Terms shall be governed by and defined following the laws of __________[cite: 647]. __________ and yourself irrevocably consent that the courts of __________ shall have exclusive jurisdiction to resolve any dispute which may arise in connection with these Legal Terms[cite: 648].</p>
+            
+            <h2>11. DISPUTE RESOLUTION</h2>
+            <h3>Informal Negotiations</h3>
+            <p>To expedite resolution and control the cost of any dispute, controversy, or claim related to these Legal Terms (each a "Dispute" and collectively, the "Disputes") brought by either you or us (individually, a "Party" and collectively, the "Parties"), the Parties agree to first attempt to negotiate any Dispute (except those Disputes expressly provided below) informally for at least __________ days before initiating arbitration[cite: 649]. Such informal negotiations commence upon written notice from one Party to the other Party[cite: 650].</p>
+            
+            <h3>Binding Arbitration</h3>
+            <p>If the parties are unable to resolve the dispute through informal negotiation, the dispute shall be finally resolved by arbitration in accordance with the United Nations Commission on International Trade Law Arbitration Rules in force at the time of commencement of the arbitration[cite: 651]. The number of arbitrators shall be __________. The seat, or legal place, or arbitration shall be __________. The language of the proceedings shall be __________. The governing law of these Legal Terms shall be substantive law of __________[cite: 652, 653].</p>
+            
+            <h3>Restrictions</h3>
+            <p>The Parties agree that any arbitration shall be limited to the Dispute between the Parties individually[cite: 654]. To the full extent permitted by law, (a) no arbitration shall be joined with any other proceeding; (b) there is no right or authority for any Dispute to be arbitrated on a class-action basis or to utilize class action procedures; and (c) there is no right or authority for any Dispute to[cite: 655, 656, 657]...</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page12" class="page-section">
+            <p>...be brought in a purported representative capacity on behalf of the general public or any other persons[cite: 658].</p>
+            <h3>Exceptions to Informal Negotiations and Arbitration</h3>
+            <p>The Parties agree that the following Disputes are not subject to the above provisions concerning informal negotiations binding arbitration: (a) any Disputes seeking to enforce or protect, or concerning the validity of, any of the intellectual property rights of a Party; (b) any Dispute related to, or arising from, allegations of theft, piracy, invasion of privacy, or unauthorized use; and (c) any claim for injunctive relief[cite: 659, 660, 661].</p>
+            
+            <h2>12. CORRECTIONS</h2>
+            <p>There may be information on the Services that contains typographical errors, inaccuracies, or omissions, including descriptions, pricing, availability, and various other information[cite: 662]. We reserve the right to correct any errors, inaccuracies, or omissions and to change or update the information on the Services at any time, without prior notice[cite: 663].</p>
+            
+            <h2>13. DISCLAIMER</h2>
+            <div class="disclaimer-box">
+                THE SERVICES ARE PROVIDED ON AN AS-IS AND AS-AVAILABLE BASIS[cite: 664]. YOU AGREE THAT YOUR USE OF THE SERVICES WILL BE AT YOUR SOLE RISK[cite: 665]. TO THE FULLEST EXTENT PERMITTED BY LAW, WE DISCLAIM ALL WARRANTIES, EXPRESS OR IMPLIED, IN CONNECTION WITH THE SERVICES AND YOUR USE THEREOF, INCLUDING, WITHOUT LIMITATION, THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT[cite: 666]. WE MAKE NO WARRANTIES OR REPRESENTATIONS ABOUT THE ACCURACY OR COMPLETENESS OF THE SERVICES' CONTENT OR THE CONTENT OF ANY WEBSITES OR MOBILE APPLICATIONS LINKED TO THE SERVICES AND WE WILL ASSUME NO LIABILITY OR RESPONSIBILITY FOR ANY (1) ERRORS, MISTAKES, OR INACCURACIES OF CONTENT AND MATERIALS, (2) PERSONAL INJURY OR PROPERTY DAMAGE, OF ANY NATURE WHATSOEVER, RESULTING FROM YOUR [cite: 667]
+            </div>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page13" class="page-section">
+            <div class="disclaimer-box">
+                ACCESS TO AND USE OF THE SERVICES, (3) ANY UNAUTHORIZED ACCESS TO OR USE OF OUR SECURE SERVERS AND/OR ANY AND ALL PERSONAL INFORMATION AND/OR FINANCIAL INFORMATION STORED THEREIN, (4) ANY INTERRUPTION OR CESSATION OF TRANSMISSION TO OR FROM THE SERVICES, (5) ANY BUGS, VIRUSES, TROJAN HORSES, OR THE LIKE WHICH MAY BE TRANSMITTED TO OR THROUGH THE SERVICES BY ANY THIRD PARTY, AND/OR (6) ANY ERRORS OR OMISSIONS IN ANY CONTENT AND MATERIALS OR FOR ANY LOSS OR DAMAGE OF ANY KIND INCURRED AS A RESULT OF THE USE OF ANY CONTENT POSTED, TRANSMITTED, OR OTHERWISE MADE AVAILABLE VIA THE SERVICES[cite: 668, 669]. WE DO NOT WARRANT, ENDORSE, GUARANTEE, OR ASSUME RESPONSIBILITY FOR ANY PRODUCT OR SERVICE ADVERTISED OR OFFERED BY A THIRD PARTY THROUGH THE SERVICES, ANY HYPERLINKED WEBSITE, OR ANY WEBSITE OR MOBILE APPLICATION FEATURED IN ANY BANNER OR OTHER ADVERTISING, AND WE WILL NOT BE A PARTY TO OR IN ANY WAY BE RESPONSIBLE FOR MONITORING ANY TRANSACTION BETWEEN YOU AND ANY THIRD-PARTY PROVIDERS OF PRODUCTS OR SERVICES[cite: 670]. AS WITH THE PURCHASE OF A PRODUCT OR SERVICE THROUGH ANY MEDIUM OR IN ANY ENVIRONMENT, YOU SHOULD USE YOUR BEST JUDGMENT AND EXERCISE CAUTION WHERE APPROPRIATE[cite: 671].
+            </div>
+            
+            <h2>14. LIMITATIONS OF LIABILITY</h2>
+            <div class="disclaimer-box" style="background-color: #fffbfa; border-color: #fee2e2;">
+                IN NO EVENT WILL WE OR OUR DIRECTORS, EMPLOYEES, OR AGENTS BE LIABLE TO YOU OR ANY THIRD PARTY FOR ANY DIRECT, INDIRECT, CONSEQUENTIAL, EXEMPLARY, INCIDENTAL, SPECIAL, OR PUNITIVE DAMAGES, INCLUDING LOST PROFIT, LOST REVENUE, LOSS OF DATA, OR OTHER DAMAGES ARISING FROM YOUR USE OF THE SERVICES, EVEN IF WE HAVE BEEN ADVISED OF THE POSSIBILITY OF SUCH DAMAGES[cite: 672]. NOTWITHSTANDING ANYTHING TO THE CONTRARY CONTAINED HEREIN, OUR LIABILITY TO YOU FOR ANY CAUSE WHATSOEVER AND REGARDLESS OF THE FORM OF THE ACTION, WILL AT ALL TIMES BE LIMITED TO THE LESSER OF THE AMOUNT PAID, IF ANY, BY YOU TO US[cite: 673]. CERTAIN US STATE LAWS AND INTERNATIONAL LAWS DO NOT ALLOW LIMITATIONS ON IMPLIED [cite: 674]
+            </div>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page14" class="page-section">
+            <div class="disclaimer-box" style="background-color: #fffbfa; border-color: #fee2e2;">
+                WARRANTIES OR THE EXCLUSION OR LIMITATION OF CERTAIN DAMAGES[cite: 675]. IF THESE LAWS APPLY TO YOU, SOME OR ALL OF THE ABOVE DISCLAIMERS OR LIMITATIONS MAY NOT APPLY TO YOU, AND YOU MAY HAVE ADDITIONAL RIGHTS[cite: 676].
+            </div>
+            
+            <h2>15. INDEMNIFICATION</h2>
+            <p>You agree to defend, indemnify, and hold us harmless, including our subsidiaries, affiliates, and all of our respective officers, agents, partners, and employees, from and against any loss, damage, liability, claim, or demand, including reasonable attorneys’ fees and expenses, made by any third party due to or arising out of: (1) use of the Services; (2) breach of these Legal Terms; (3) any breach of your representations and warranties set forth in these Legal Terms; (4) your violation of the rights of a third party, including but not limited to intellectual property rights; or (5) any overt harmful act toward any other user of the Services with whom you connected via the Services[cite: 677, 678, 679, 680].</p>
+            <p>Notwithstanding the foregoing, we reserve the right, at your expense, to assume the exclusive defense and control of any matter for which you are required to indemnify us, and you agree to cooperate, at your expense, with our defense of such claims[cite: 681]. We will use reasonable efforts to notify you of any such claim, action, or proceeding which is subject to this indemnification upon becoming aware of it[cite: 682].</p>
+            
+            <h2>16. USER DATA</h2>
+            <p>We will maintain certain data that you transmit to the Services for the purpose of managing the performance of the Services, as well as data relating to your use of the Services[cite: 683]. Although we perform regular routine backups of data, you are solely responsible for all data that you transmit or that relates to any activity you have undertaken using the Services[cite: 684]. You agree that we shall have no liability to you for any loss or corruption of any such data, and you hereby waive any right of action against us arising from any such loss or corruption of such data[cite: 685].</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page15" class="page-section">
+            <h2>17. ELECTRONIC COMMUNICATIONS, TRANSACTIONS, AND SIGNATURES</h2>
+            <p>Visiting the Services, sending us emails, and completing online forms constitute electronic communications[cite: 686]. You consent to receive electronic communications, and you agree that all agreements, notices, disclosures, and other communications we provide to you electronically, via email and on the Services, satisfy any legal requirement that such communication be in writing[cite: 687].</p>
+            <div class="disclaimer-box">
+                YOU HEREBY AGREE TO THE USE OF ELECTRONIC SIGNATURES, CONTRACTS, ORDERS, AND OTHER RECORDS, AND TO ELECTRONIC DELIVERY OF NOTICES, POLICIES, AND RECORDS OF TRANSACTIONS INITIATED OR COMPLETED BY US OR VIA THE SERVICES[cite: 688].
+            </div>
+            <p>You hereby waive any rights or requirements under any statutes, regulations, rules, ordinances, or other laws in any jurisdiction which require an original signature or delivery or retention of non-electronic records, or to payments or the granting of credits by any means other than electronic means[cite: 689].</p>
+            
+            <h2>18. MISCELLANEOUS</h2>
+            <p>These Legal Terms and any policies or operating rules posted by us on the Services or in respect to the Services constitute the entire agreement and understanding between you and us[cite: 690]. Our failure to exercise or enforce any right or provision of these Legal Terms shall not operate as a waiver of such right or provision[cite: 691]. These Legal Terms operate to the fullest extent permissible by law[cite: 692]. We may assign any or all of our rights and obligations to others at any time[cite: 693]. We shall not be responsible or liable for any loss, damage, delay, or failure to act caused by any cause beyond our reasonable control[cite: 694]. If any provision or part of a provision of these Legal Terms is determined to be unlawful, ... [cite: 695]</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <button class="btn-nav" onclick="changePage(1)">Siguiente Página &rarr;</button>
+            </div>
+        </section>
+
+        <section id="page16" class="page-section">
+            <p>... void, or unenforceable, that provision or part of the provision is deemed severable from these Legal Terms and does not affect the validity and enforceability of any remaining provisions[cite: 696]. There is no joint venture, partnership, employment or agency relationship created between you and us as a result of these Legal Terms or use of the Services[cite: 697]. You agree that these Legal Terms will not be construed against us by virtue of having drafted them[cite: 698]. You hereby waive any and all defenses you may have based on the electronic form of these Legal Terms and the lack of signing by the parties hereto to execute these Legal Terms[cite: 699].</p>
+            
+            <h2>19. CONTACT US</h2>
+            <p>In order to resolve a complaint regarding the Services or to receive further information regarding use of the Services, please contact us at:</p>
+            <div class="disclaimer-box" style="background-color: #f8fafc; color: #0f172a; font-weight: bold;">
+                joseantoniorodriguezflores34@gmail.com [cite: 700]
+            </div>
+            
+            <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 30px 0;">
+            <p style="font-size: 0.85rem; color: #94a3b8; text-align: center;">This Terms and Conditions was created using Termly's Terms and Conditions Generator [cite: 700]</p>
+
+            <div class="flex-buttons">
+                <button class="btn-nav" onclick="changePage(-1)">&larr; Anterior</button>
+                <span></span>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const pages = [
+            'page1', 'page2', 'page3', 'page4', 'page5', 'page6', 'page7', 'page8',
+            'page9', 'page10', 'page11', 'page12', 'page13', 'page14', 'page15', 'page16'
+        ];
+        
+        function navigateToPage(pageId) {
+            pages.forEach(id => {
+                document.getElementById(id).classList.remove('active');
+            });
+            document.getElementById(pageId).classList.add('active');
+            document.getElementById('pageSelect').value = pageId;
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function changePage(direction) {
+            const select = document.getElementById('pageSelect');
+            const currentIndex = pages.indexOf(select.value);
+            const nextIndex = currentIndex + direction;
+            
+            if (nextIndex >= 0 && nextIndex < pages.length) {
+                navigateToPage(pages[nextIndex]);
+            }
+        }
+    </script>
+</body>
+</html>
